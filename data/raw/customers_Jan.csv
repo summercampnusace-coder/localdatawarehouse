@@ -1,0 +1,94 @@
+customer_id,name,city,loyalty_tier,snapshot_date
+1,Customer 1,Toronto,platinum,1/1/2026
+2,Customer 2,Toronto,bronze,1/1/2026
+3,Customer 3,Victoria,bronze,1/1/2026
+4,Customer 4,Halifax,platinum,1/1/2026
+5,Customer 5,Victoria,bronze,1/1/2026
+6,Customer 6,Halifax,platinum,1/1/2026
+7,Customer 7,Toronto,bronze,1/1/2026
+8,Customer 8,Victoria,bronze,1/1/2026
+9,Customer 9,Montreal,platinum,1/1/2026
+10,Customer 10,Ottawa,silver,1/1/2026
+11,Customer 11,Toronto,platinum,1/1/2026
+12,Customer 12,Halifax,bronze,1/1/2026
+13,Customer 13,Toronto,gold,1/1/2026
+14,Customer 14,Halifax,bronze,1/1/2026
+15,Customer 15,Montreal,silver,1/1/2026
+16,Customer 16,Vancouver,gold,1/1/2026
+17,Customer 17,Vancouver,bronze,1/1/2026
+18,Customer 18,Victoria,silver,1/1/2026
+19,Customer 19,Montreal,gold,1/1/2026
+20,Customer 20,Vancouver,silver,1/1/2026
+21,Customer 21,Montreal,bronze,1/1/2026
+22,Customer 22,Ottawa,silver,1/1/2026
+23,Customer 23,Ottawa,bronze,1/1/2026
+24,Customer 24,Victoria,gold,1/1/2026
+25,Customer 25,Toronto,gold,1/1/2026
+26,Customer 26,Victoria,gold,1/1/2026
+27,Customer 27,Halifax,bronze,1/1/2026
+28,Customer 28,Halifax,gold,1/1/2026
+29,Customer 29,Vancouver,silver,1/1/2026
+30,Customer 30,Calgary,gold,1/1/2026
+31,Customer 31,Victoria,platinum,1/1/2026
+32,Customer 32,Vancouver,gold,1/1/2026
+33,Customer 33,Vancouver,gold,1/1/2026
+34,Customer 34,Ottawa,gold,1/1/2026
+35,Customer 35,Halifax,bronze,1/1/2026
+36,Customer 36,Vancouver,silver,1/1/2026
+37,Customer 37,Calgary,gold,1/1/2026
+38,Customer 38,Toronto,platinum,1/1/2026
+39,Customer 39,Vancouver,platinum,1/1/2026
+40,Customer 40,Vancouver,bronze,1/1/2026
+41,Customer 41,Montreal,bronze,1/1/2026
+42,Customer 42,Vancouver,gold,1/1/2026
+43,Customer 43,Toronto,silver,1/1/2026
+44,Customer 44,Ottawa,gold,1/1/2026
+45,Customer 45,Halifax,platinum,1/1/2026
+46,Customer 46,Halifax,silver,1/1/2026
+47,Customer 47,Ottawa,gold,1/1/2026
+48,Customer 48,Ottawa,gold,1/1/2026
+49,Customer 49,Montreal,bronze,1/1/2026
+50,Customer 50,Vancouver,gold,1/1/2026
+51,Customer 51,Toronto,platinum,1/1/2026
+52,Customer 52,Ottawa,platinum,1/1/2026
+53,Customer 53,Halifax,bronze,1/1/2026
+54,Customer 54,Halifax,bronze,1/1/2026
+55,Customer 55,Vancouver,silver,1/1/2026
+56,Customer 56,Ottawa,platinum,1/1/2026
+57,Customer 57,Halifax,platinum,1/1/2026
+58,Customer 58,Toronto,platinum,1/1/2026
+59,Customer 59,Montreal,silver,1/1/2026
+60,Customer 60,Halifax,bronze,1/1/2026
+61,Customer 61,Calgary,gold,1/1/2026
+62,Customer 62,Ottawa,silver,1/1/2026
+63,Customer 63,Calgary,silver,1/1/2026
+64,Customer 64,Ottawa,bronze,1/1/2026
+65,Customer 65,Toronto,silver,1/1/2026
+66,Customer 66,Halifax,gold,1/1/2026
+67,Customer 67,Victoria,platinum,1/1/2026
+68,Customer 68,Calgary,platinum,1/1/2026
+69,Customer 69,Montreal,gold,1/1/2026
+70,Customer 70,Calgary,bronze,1/1/2026
+71,Customer 71,Calgary,platinum,1/1/2026
+72,Customer 72,Calgary,silver,1/1/2026
+73,Customer 73,Vancouver,silver,1/1/2026
+74,Customer 74,Montreal,bronze,1/1/2026
+75,Customer 75,Victoria,silver,1/1/2026
+76,Customer 76,Victoria,silver,1/1/2026
+77,Customer 77,Calgary,platinum,1/1/2026
+78,Customer 78,Calgary,bronze,1/1/2026
+79,Customer 79,Ottawa,gold,1/1/2026
+80,Customer 80,Calgary,silver,1/1/2026
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
