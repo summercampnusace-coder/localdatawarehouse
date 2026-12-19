@@ -11,7 +11,7 @@ duckdb 2.0.1):
 
 | Part | What you build | Tools |
 |---|---|---|
-| 1. Bronze → Silver → Gold | Medallion pipeline on Delta Lake with an SCD Type 2 customer dimension and star-schema gold KPIs — the [fabric-analytics-pipeline](https://github.com/ChetanSarda99/fabric-analytics-pipeline) reference repo, run exactly as shipped | Jupyter + Polars + `deltalake` |
+| 1. Bronze → Silver → Gold | Medallion pipeline on Delta Lake with an SCD Type 2 customer dimension and star-schema gold KPIs — run exactly as shipped | Jupyter + Polars + `deltalake` |
 | 2. DuckDB as the warehouse | A single-file DuckDB warehouse that reads the gold Delta tables natively and serves SQL KPI queries | `duckdb` |
 | 3. Loading from an API with dlt | A pipeline that pulls live GitHub issues from the GitHub REST API into a DuckDB file, following the official [dlt tutorial](https://dlthub.com/docs/tutorial/load-data-from-an-api) | `dlt` |
 
