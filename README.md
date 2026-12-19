@@ -1,4 +1,4 @@
-# localdatawarehouse
+# Localdatawarehouse
 medallion-architecture pipeline — bronze → silver → gold   for a local datawarehouse
 
 Note: This remains a lab practice prepared for NUS Executive Education by sowjs for internal educational purposes only. Please do not distribute it.
@@ -19,23 +19,29 @@ duckdb 2.0.1):
 
 ## Files
 
-- `00_lab_guide.ipynb` — the student guide. Open it in Jupyter, run
+- `L02_data_warehouse_setup_and_verify.ipynb` — the student guide. Open it in Jupyter, run
   top-to-bottom, and it *is* the lab: setup, the three pipeline runs, the
   DuckDB warehouse, and the dlt pipeline, with verified expected outputs
   in each section.
 
 ## Quick start (what the notebook does)
-
-```bash
-# 1. venv + deps
-python -m venv .venv
-# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
-pip install polars deltalake pandas pyarrow jupyter matplotlib dlt duckdb ipykernel
-python -m ipykernel install --user --name labenv --display-name "Lab (venv)"
-jupyter lab
+Student Instructions
+1. Download the lab files
+Open the setup notebook and run its first cell to download the lab repository to your computer. Run the setup cell only once. If the localdatawarehouse folder already exists, use that copy instead of cloning it again.
 
 # 2. inside the notebook (all cells):
-#    - clone datawarehouse-pipeline
 #    - execute its 01/02/03 notebooks (bronze → silver → gold)
 #    - build warehouse.duckdb from the gold Delta tables (delta extension)
 #    - run dlt quick_start 
+
+
+# Instructions: Run tthe pipeline notebooks in order
+Open the downloaded localdatawarehouse folder in Jupyter. Run each pipeline notebook from top to bottom, in this order:
+1. Bronze — loads the raw data.
+2. Silver — cleans and transforms the Bronze data.
+3. Gold — creates the final tables for analysis.
+Complete each notebook before moving to the next one. This order matters because each stage uses the data created by the previous stage.
+3. Check the generated data
+After the Gold notebook finishes, the Bronze, Silver, and Gold data should be available on your laptop in the locations created by the notebooks. You can then continue with the remaining lab activities, such as querying the Gold data with DuckDB.
+Before you start: Make sure you have the required Python version and packages installed, as described in the setup notebook. Ensure that all notebook cells finish successfully before moving o
+
